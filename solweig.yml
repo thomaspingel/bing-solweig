@@ -1,0 +1,11 @@
+name: solweig
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - "--only-binary=:all:"
+      - rasterio==1.5.2
+      - solweig==0.1.0b106

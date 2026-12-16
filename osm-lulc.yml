@@ -1,0 +1,12 @@
+name: osm-lulc
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - "osmnx>=2,<3"
+  - "shapely>=2.1,<3"
+  - rasterio
+  - pyproj
+  - numpy
+  - requests
